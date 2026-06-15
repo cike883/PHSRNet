@@ -1,6 +1,6 @@
-# FCRL-Net
+# PHSRNet
 
-Official implementation of **FCRL-Net: Frequency-Aware Complementary Representation Learning for Hyperspectral and LiDAR Data Classification**.
+Official implementation of **PHSRNet**.
 
 The source code, trained models, and experimental configuration files will be released after the paper is accepted.
 
